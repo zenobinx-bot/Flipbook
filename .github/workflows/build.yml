@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip Flipbook
-        run: unzip -o FlipbookAndroid.zip
+        run: unzip -o FlipbookAndroid2.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
